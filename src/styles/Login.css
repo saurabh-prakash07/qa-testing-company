@@ -1,0 +1,28 @@
+.login-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0f172a;
+  }
+  
+  .login-box{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    width:350px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+  }
+  
+  .login-box input{
+    padding:12px;
+  }
+  
+  .login-box button{
+    padding:12px;
+    background:#38bdf8;
+    border:none;
+    color:white;
+  }

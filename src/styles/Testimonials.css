@@ -1,0 +1,11 @@
+.testimonials{
+    padding:80px 8%;
+    text-align:center;
+  }
+  
+  .testimonial-card{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    margin-top:30px;
+  }
